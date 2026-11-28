@@ -1,0 +1,7 @@
+@"
+node_modules/
+.env
+backend/.env
+backend/src/activity-logs.json
+.DS_Store
+"@ | Set-Content -Path ".gitignore" -Encoding UTF8
