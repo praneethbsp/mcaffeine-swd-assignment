@@ -98,3 +98,15 @@ mcaffeine-swd-assignment/
 2. **Before / After Diffs**: Resource webhooks deliver post-change state (`updated_values`) without prior snapshots (`previous_values: null`). Production field-level diffs store prior resource snapshots in PostgreSQL on each ingestion cycle.
 3. **Theme & Code Tracking**: Visual Theme Editor edits and Git/CI deployments expose different telemetry; production code auditing combines Shopify `themes/publish` webhooks with GitHub Actions deployment webhooks.
 4. **Storage Choice**: The MVP persists normalized events to `activity-logs.json` for zero-dependency portability; production replaces this with **PostgreSQL** (indexed on `(store_id, event_timestamp_utc)` with UTC storage and `Asia/Kolkata` presentation).
+
+## Verification Screenshots
+
+### 1. Multipurpose Listing Section (Shopify Theme Editor)
+**Products View:**
+![Multipurpose Listing Products](screenshots/theme-products-slider.png)
+
+**Dynamic Content Type Switching (Blog Articles Fallback):**
+![Multipurpose Listing Blog Fallback](screenshots/theme-blog-fallback.png)
+
+### 2. Centralized Master Audit Logs Dashboard (IST)
+![Master Audit Logs Dashboard](screenshots/audit-logs-dashboard.png)
